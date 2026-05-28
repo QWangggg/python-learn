@@ -1,0 +1,14 @@
+# mac
+DS_Store
+
+# temp
+/temp
+
+# cache
+__pycache__
+
+# env
+.env
+
+# frontend
+node_modules
